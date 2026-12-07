@@ -119,12 +119,15 @@ char pass[] = "your_wifi_password";
 | `NOTIFY_GAP_MS` | 60000 | Minimum time between repeat notifications |
 
 ## Testing
+<img width="410" height="718" alt="1" src="https://github.com/user-attachments/assets/0748aa89-de19-405b-b93a-16106b997637" />
 
 Tested with the Arduino Serial Monitor and the hardware. In clean air the gas reading was about 88 to 93 against a threshold of 294, with WiFi and Blynk connected. Presenting flame and smoke to the sensors made the buzzer beep, the red LED flash with it and the blue LED go off. Alarm events were sent to Blynk.
 
 **Success targets for evaluation:** alarm starts within about 2 seconds of confirmed danger, phone alert arrives within about 10 seconds, and 5 out of 5 repeated demonstrations pass. Record your own trial results in `docs/`.
 
 ## Simulation
+
+<img width="1517" height="606" alt="Arduno Project Fire and Gas Detection system with alarmSystem" src="https://github.com/user-attachments/assets/bf6e4dbc-bb4f-4626-a30d-26b8ecb0c114" />
 
 The design was validated in Wokwi before the physical build: **https://www.tinkercad.com/things/lpsJt3cLCLU-arduno-project-fire-and-gas-detection-system-with-alarmsystem/editel?returnTo=https%3A%2F%2Fwww.tinkercad.com%2Fdashboard%3Fsource%3Dpwa**. Use a potentiometer in place of the gas sensor and a button in place of the flame sensor.
 
@@ -157,7 +160,7 @@ The design was validated in Wokwi before the physical build: **https://www.tinke
 Battery backup, a temperature sensor to confirm fire, SMS alerts with a GSM module, a relay to cut off gas or start a fan, MQTT with open JSON data, and a proper enclosure.
 
 ## Repository structure
-
+link: https://github.com/barriemamadu1201-bit/DTECH102_Group3_FinalProject_bit1102_Sem-3/edit/main/README.md
 ```
 .
 ├── fire_gas_alert.ino
