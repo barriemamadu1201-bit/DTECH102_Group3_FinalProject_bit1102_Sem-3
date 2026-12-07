@@ -126,7 +126,7 @@ Tested with the Arduino Serial Monitor and the hardware. In clean air the gas re
 
 ## Simulation
 
-The design was validated in Wokwi before the physical build: **[add your Wokwi link here]**. Use a potentiometer in place of the gas sensor and a button in place of the flame sensor.
+The design was validated in Wokwi before the physical build: **https://www.tinkercad.com/things/lpsJt3cLCLU-arduno-project-fire-and-gas-detection-system-with-alarmsystem/editel?returnTo=https%3A%2F%2Fwww.tinkercad.com%2Fdashboard%3Fsource%3Dpwa**. Use a potentiometer in place of the gas sensor and a button in place of the flame sensor.
 
 ## Digital Public Goods alignment
 
